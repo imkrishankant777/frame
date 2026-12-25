@@ -2,6 +2,32 @@
 
 A focused Next.js + TypeScript workspace for independent YouTube thumbnail designers. Includes clients, projects, private thumbnail versions, revision timelines, payment tracking, account settings, CSV exports, and responsive light/dark/system themes.
 
+## About Frame
+
+Frame is a focused workspace designed to help independent YouTube thumbnail designers manage their creative business without relying on multiple disconnected tools.
+
+The project aims to simplify client management, thumbnail workflows, revisions, and payment tracking in one place.
+
+## Key Features
+
+- Client and project management
+- Private thumbnail uploads and version tracking
+- Revision timelines and final thumbnail selection
+- Payment tracking and CSV exports
+- Secure authentication and account management
+- Responsive desktop and mobile layouts
+- Light, dark, and system themes
+- Interactive preview with disposable sample data
+
+## Technology Stack
+
+- Next.js
+- TypeScript
+- React
+- Supabase
+- PostgreSQL
+- Vercel
+
 ## Run locally
 
 Use Node.js 22.13+ or Node.js 24 and pnpm (or npm).
@@ -114,3 +140,29 @@ See `VERIFICATION.md` for checks actually completed in this build environment an
 - Settings email changes require Supabase confirmation. Profile/business saves and the Auth email change are separate operations; failures are reported so the user can retry.
 
 Implementation follows the official [Next.js installation/deployment guidance](https://nextjs.org/docs/app/getting-started/installation), [Supabase cookie-based server auth](https://supabase.com/docs/guides/auth/server-side/creating-a-client?framework=nextjs), and [password recovery documentation](https://supabase.com/docs/guides/auth/passwords).
+
+## Contributing
+
+Frame welcomes contributions from developers, designers, and creative professionals.
+
+You can help improve the project by:
+
+- Reporting bugs
+- Suggesting new features
+- Improving documentation
+- Submitting pull requests
+- Sharing feedback from real creative workflows
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
+
+## License
+
+Frame is released under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+## Maintainer
+
+Krishankant
+
+GitHub: https://github.com/imkrishankant777
